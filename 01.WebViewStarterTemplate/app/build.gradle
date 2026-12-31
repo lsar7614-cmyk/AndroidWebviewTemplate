@@ -1,23 +1,43 @@
-package com.webviewtemplate.webviewtemplate
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+}
 
-import android.app.Activity
-import android.content.Intent
-import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
+android {
+    namespace 'com.webviewtemplate.webviewtemplate'
+    compileSdk 34
 
-class SplashActivity : Activity() {
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_splash_wall)
-
-        Handler(Looper.getMainLooper()).postDelayed({
-            setContentView(R.layout.activity_splash_dragon)
-
-            Handler(Looper.getMainLooper()).postDelayed({
-                startActivity(Intent(this, MainActivity::class.java))
-                finish()
-            }, 1500) // နဂါးပုံ 1.5 စက္ကန့်
-        }, 1500) // မဟာတံတိုင်းပုံ 1.5 စက္ကန့်
+    defaultConfig {
+        applicationId "com.webviewtemplate.webviewtemplate"
+        minSdk 19
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
     }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'androidx.webkit:webkit:1.9.0'
 }
