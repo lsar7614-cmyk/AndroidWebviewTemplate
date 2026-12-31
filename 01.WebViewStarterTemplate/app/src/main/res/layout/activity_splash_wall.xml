@@ -8,6 +8,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scaleType="centerCrop"
-        android:src="@drawable/save_20261231_183253"
+        android:src="@drawable/china_2d_splash"
         android:contentDescription="Wall Splash" />
+
 </FrameLayout>
