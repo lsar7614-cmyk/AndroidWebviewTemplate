@@ -1,4 +1,4 @@
-package com.example.webviewstarter // MainActivity.kt ထဲက package နဲ့ တူအောင်ပြင်ပါ
+package com.webviewtemplate.webviewtemplate
 
 import android.content.Intent
 import android.os.Bundle
