@@ -8,6 +8,7 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scaleType="centerCrop"
-        android:src="@drawable/img_1798718223820"
+        android:src="@drawable/splash_img_1798718223820"
         android:contentDescription="Dragon Splash" />
+
 </FrameLayout>
